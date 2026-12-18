@@ -1,0 +1,56 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <locale.h>
+
+//não usar vetores
+//precisa das variaveis para guardar as notas, precisa ser antes pro calculo de media
+
+int main (){
+	setlocale(LC_ALL,"Portuguese");
+	
+	double N1,N2,N3,N4,N5,N6,N7,N8,N9,N10,N11,N12,N13,N14,N15,N16,N17,N18,N19,N20,Media;
+	scanf("%lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n %lf\n"
+	       ,&N1,&N2,&N3,&N4,&N5,&N6,&N7,&N8,&N9,&N10,&N11,&N12,&N13,&N14,&N15,&N16,&N17,&N18,&N19,&N20);
+	Media = (N1+N2+N3+N4+N5+N6+N7+N8+N9+N10+N11+N12+N13+N14+N15+N16+N17+N18+N19+N20)/20;
+	
+	if(N1>Media)
+		printf("%.2lf",N1);
+	if(N2>Media)
+		printf("%.2lf",N2);
+	if(N3>Media)
+		printf("%.2lf",N3);
+	if(N4>Media)
+		printf("%.2lf",N4);
+	if(N5>Media)
+		printf("%.2lf",N5);
+	if(N6>Media)
+		printf("%.2lf",N6);
+	if(N7>Media)
+		printf("%.2lf",N7);
+	if(N8>Media)
+		printf("%.2lf",N8);
+	if(N9>Media)
+		printf("%.2lf",N9);
+	if(N10>Media)
+		printf("%.2lf",N10);
+	if(N11>Media)
+		printf("%.2lf",N11);
+	if(N12>Media)
+		printf("%.2lf",N12);
+	if(N13>Media)
+		printf("%.2lf",N13);
+	if(N14>Media)
+		printf("%.2lf",N14);
+	if(N15>Media)
+		printf("%.2lf",N15);
+	if(N16>Media)
+		printf("%.2lf",N16);
+	if(N17>Media)
+		printf("%.2lf",N17);
+	if(N18>Media)
+		printf("%.2lf",N18);
+	if(N19>Media)
+		printf("%.2lf",N19);
+	if(N20>Media)
+		printf("%.2lf",N20);
+}
